@@ -18,6 +18,10 @@ Thus, this mod is grounded in semi-realistic chemistry and physics. <br>
 <div align = center>
   
 ## Mechanics
+![Mechanics](.github/mechanics.png)
+<br>
+
+
 </div>
 - Each team has their own unique set of blocks! <br>
 - Even environments have their own little logs, so you know about their lore! <br>
@@ -34,6 +38,10 @@ Unless someone wants to help :D
 <div align = center>
   
 ## Music
+![Soundtracks](.github/soundtracks.png)
+<br>
+
+
 </div>
 Project: Overthrow currently includes 2 custom-made tracks just for itself! <br>
 Music solely made by Zeta-Gl1tch- <br>
@@ -42,6 +50,9 @@ Music solely made by Zeta-Gl1tch- <br>
 <div align = center>
   
 ## Contributors
+![Playtesters](.github/playtesters.png)
+<br>
+
 </div>
 Making a mod for someone like me would not be possible without peak people helping and playtesting! <br>
 So, thank you to all of these people: <br>
