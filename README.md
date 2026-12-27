@@ -1,11 +1,10 @@
 <div align = center>
 <br>
 
-![Logo]
+![logo]
 <br>
 
-Project: Overthrow intends to add an entirely new campaign to the game, <br>
-In which you play on Ion. <br>
+Project: Overthrow intends to add an entirely new campaign to the game, in which you play on Ion. <br>
 This planet (will be) loaded sworn enemies, difficulty, and biological catastrophes. <br>
 The best part? The aim is to reuse ZERO vanilla content, and any reused content is remade to be more realistic! <br>
 Thus, this mod is grounded in semi-realistic chemistry and physics. <br>
@@ -13,8 +12,8 @@ Thus, this mod is grounded in semi-realistic chemistry and physics. <br>
 
 ## Overview
 </div>
-- Over 40 pieces of unique content! Including: Environments, extraction, units, and more!
-- Currently 1 sector and 0 optional sectors as it is still a work in progress.
+- Over 40 pieces of unique content! Including: Environments, extraction, units, and more! <br>
+- Currently 1 sector and 0 optional sectors as it is still a work in progress. <br>
 <br>
 
 <div align = center>
