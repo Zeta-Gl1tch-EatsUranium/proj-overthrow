@@ -1,7 +1,6 @@
 <div align = center>
-<br>
 
-![Logo]
+![Logo](sprites-override/ui/logo.png)
 <br>
 
 Project: Overthrow intends to add an entirely new campaign to the game, in which you play on Ion. <br>
@@ -46,7 +45,7 @@ Music solely made by Zeta-Gl1tch- <br>
 </div>
 Making a mod for someone like me would not be possible without peak people helping and playtesting! <br>
 So, thank you to all of these people: <br>
-Sh1penfire for helping with their #IMMENSE KNOWLEDGE OF MODDING. <br>
+Sh1penfire for helping with their IMMENSE KNOWLEDGE OF MODDING. <br>
 ProtoN for helping with a single line of code lol. <br>
 Noobtech Corporation and Andrei for playtesting. <br>
 <br>
