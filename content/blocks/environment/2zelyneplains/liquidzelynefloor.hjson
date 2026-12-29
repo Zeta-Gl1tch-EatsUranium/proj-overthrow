@@ -1,5 +1,4 @@
 type: floor
-name: Liquid Zelyne
 variants: 1
 // Special
 isLiquid: true

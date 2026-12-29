@@ -28,8 +28,7 @@ The basic idea is that there are 4 teams, which each have their set of unique co
 Inspired by:
 Aquarion
   Asthosus
-    [orange[]]Echo[[]] [#5aaabd[]]Fleet[[]]
-      [[]#ea9ad6]Meld[[]]
+    [[]#ea9ad6]Meld[[]]
 
 COMPLETED CONTENT:
 1 Campaign Sector, 0 Optional Sectors
@@ -146,7 +145,13 @@ korracoreunit-echo
       // Sartrov
       // Overgrowth
       // Tyra
-  // Environment
+  // Status
+  // Research Logs
+    // Environment
+barrens
+zelyneplains
+transitionzones
+  // Environment Blocks
     // Granite
 granitefloor
 graniteboulder
@@ -172,12 +177,14 @@ ironore-block
 goldwall
 goldformation
 goldore-block
-  // Status
-  // Research Logs
-    // Environment
-barrens
-zelyneplains
-transitionzones
+  // Weathers
+potrain
+potrain-wind
+potrainstorm
+potrainstorm-wind
+potsnow
+potsnowstorm
+duststorm
   // Sectors
 01-basin
 ]

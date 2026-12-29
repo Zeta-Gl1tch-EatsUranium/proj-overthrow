@@ -1,0 +1,20 @@
+type: particleWeather
+color:
+noiseColor:
+particleRegion: particle
+sizeMax:
+sizeMin:
+density:
+status:
+useWindVector:
+drawNoise:
+opacityMultiplier:
+baseSpeed:
+force:
+sound: wind
+soundVol:
+attrs: {
+  heat:
+  water:
+  spores:
+}

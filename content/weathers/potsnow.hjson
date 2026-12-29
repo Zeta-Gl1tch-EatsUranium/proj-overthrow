@@ -1,0 +1,20 @@
+type: particleWeather
+color: 99bbff75
+noiseColor: 99bbffff
+particleRegion: pot-snowflake
+randomParticleRotation: true
+sizeMax: 2
+sizeMin: 6
+density: 400
+useWindVector: true
+drawNoise: true
+opacityMultiplier: 0.5
+baseSpeed: 2
+force: 0
+sound: wind
+soundVol: 0.5
+attrs: {
+  heat: 0.5
+  water: 1
+  spores: 1
+}

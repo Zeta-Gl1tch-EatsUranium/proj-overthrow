@@ -114,7 +114,7 @@ startSector: 11
 clearSectorOnLose: true
 allowLaunchSchematics: true
 allowLaunchToNumbered: true
-allowLaunchLoadout: false
+allowLaunchLoadout: true
 allowSectorInvasion: false
 allowWaves: true
 defaultCore: korracore-origin

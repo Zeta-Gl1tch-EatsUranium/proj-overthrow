@@ -1,10 +1,10 @@
 type: prop
-name: Iron Cluster
 variants: 2
 breakSound: rockBreak
 // Special
 size: 1
 instantDeconstruct: false
+buildTime: 30
 requirements: [
 	iron/50
 ]

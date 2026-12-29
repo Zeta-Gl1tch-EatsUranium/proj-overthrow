@@ -1,0 +1,19 @@
+type: particleWeather
+color: 217b9c00
+noiseColor: 165980ff
+particleRegion: particle
+sizeMax: 0
+sizeMin: 0
+density: 1000
+useWindVector: true
+drawNoise: true
+opacityMultiplier: 0.35
+baseSpeed: 1.5
+force: 0
+sound: wind
+soundVol: 0.5
+attrs: {
+  heat: 0.85
+  water: 1.25
+  spores: 1.25
+}

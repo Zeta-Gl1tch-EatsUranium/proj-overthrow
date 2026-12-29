@@ -1,0 +1,15 @@
+type: rainWeather
+color: 217b9c
+density: 400
+yspeed: 4
+xspeed: 2
+sizeMin: 7.5
+sizeMax: 22.5
+stroke: 1
+sound: rain
+soundVol: 1
+attrs: {
+  heat: 0.85
+  water: 1.25
+  spores: 1.25
+}

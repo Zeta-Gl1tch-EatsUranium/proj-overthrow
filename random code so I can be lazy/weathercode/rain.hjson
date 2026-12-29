@@ -1,0 +1,15 @@
+type: rainWeather
+color:
+density:
+yspeed:
+xspeed:
+sizeMin:
+sizeMax:
+stroke:
+sound: rain
+soundVol:
+attrs: {
+  heat:
+  water:
+  spores:
+}
