@@ -59,6 +59,7 @@ gold
   // Fluids
 liquidzelyne
 pressure
+mineralwater
   // Blocks
     // Cores & Storage
       // Korra
@@ -94,6 +95,7 @@ pipebridge
 drill-rotary
 walldrill-pressurebore
 ventdrill-pressurechamber
+specdrill-icebreaker
       // Sartrov
       // Overgrowth
       // Tyra
@@ -152,13 +154,18 @@ barrens
 zelyneplains
 transitionzones
   // Environment Blocks
-    // Granite
+    // Barrens
+      // Granite
 granitefloor
 graniteboulder
 granitewall
 granitevent
 granitecorefloor
 squaregranite
+      // Weak Granite
+weakgranitefloor
+weakgraniteboulder
+weakgranitewall
     // Zelyne
 zelynefloor
 zelyneboulder
@@ -166,11 +173,12 @@ zelynewall
 liquidzelynefloor
 zelynebush
 zelynecoral
-    // Transition Zones
-      // Weak Granite
-weakgranitefloor
-weakgraniteboulder
-weakgranitewall
+    // Snow
+snowfloor
+snowboulder
+snowwall
+icysnowfloor
+icefloor
     // Ores
 ironore
 ironore-block

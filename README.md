@@ -20,7 +20,7 @@ Due to this, I recommend restarting the campaign every tenth of an update, when 
 ## Overview
 </div>
 - Currently only 40 pieces of unique content. <br>
-- Currently 1 sector and 0 optional sectors as it is still a work in progress. <br>
+- Currently 1 sector and 0 optional sectors as it is still heavily work in progress. <br>
 <br>
 
 <div align = center>

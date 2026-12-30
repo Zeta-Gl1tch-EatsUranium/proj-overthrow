@@ -1,0 +1,6 @@
+type: floor
+variants: 3
+// Special
+attributes: {
+   saltice: 0.25
+}

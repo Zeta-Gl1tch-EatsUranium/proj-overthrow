@@ -1,0 +1,7 @@
+type: floor
+variants: 3
+// Special
+blendGroup: snowfloor
+attributes: {
+   saltice: 0.15
+}

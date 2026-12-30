@@ -1,0 +1,92 @@
+type: attributeCrafter
+size: 2
+squareSprite: false
+health: 160
+armor: 0
+category: production
+requirements: [
+    iron/25
+    gold/10
+]
+buildTime: 45
+research: {
+    planet: ion
+    parent: drill-rotary
+    objectives: [
+    {
+        type: onSector
+        preset: planetaryTerminal
+    }
+  ]
+}
+researchCost: [
+    iron/150
+    gold/50
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+hasLiquids: true
+liquidCapacity: 24
+hasPower: true
+attribute: saltice
+baseEfficiency: 0
+minEfficiency: 0.1
+craftTime: 60
+consumes: {
+  power: 0.2
+}
+outputLiquid: mineralwater/0.2
+drawer: {
+  type: drawMulti
+  drawers: [
+    {
+      type: drawDefault
+    }
+    {
+      type: drawLiquidTile
+      drawLiquid: mineralwater
+      padLeft: 1
+      padTop: 1
+      padBottom: 1
+      padRight: 1
+    }
+    {
+      type: drawRegion
+      suffix: -top
+    }
+    {
+      type: DrawGlowRegion
+      suffix: -glow
+      color: c0fffc
+    }
+  ]
+}
+craftEffect: {
+  type: multiEffect
+  effects: [
+  {
+    type: waveEffect
+    sizeFrom: 0.1
+    sizeTo: 10
+    strokeFrom: 2
+    strokeTo: 0.1
+    colorFrom: c0fffc
+    colorTo: 59808e
+    lifetime: 20
+  }
+  {
+    type: waveEffect
+    sizeFrom: 0.1
+    sizeTo: 5
+    strokeFrom: 1
+    strokeTo: 0.1
+    colorFrom: c0fffc
+    colorTo: 59808e
+    lifetime: 20
+  }
+ ]
+}
+fullOverride: pot-specdrill-icebreaker-full

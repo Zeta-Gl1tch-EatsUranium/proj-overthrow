@@ -1,9 +1,9 @@
-type: liquid
+type: cellLiquid
 gas: false
 heatCapacity: 0.5
 flammability: 0.35
 explosiveness: 0
-viscosity: 0.85
+viscosity: 0.75
 temperature: 0.6
 color: 387658
 research: {
@@ -12,4 +12,17 @@ research: {
 }
 shownPlanets: [
     ion
+]
+// Special
+spreadTarget: mineralwater
+spreadConversion: 1.25
+removeScaling: 0.25
+maxSpread: 0.75
+spreadDamage: 0.1
+cells: 6
+colorFrom: 68c67c
+colorTo: 315a4b
+incinerable: true
+canStayOn: [
+  water
 ]
