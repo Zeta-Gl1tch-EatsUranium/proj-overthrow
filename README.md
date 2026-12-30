@@ -9,6 +9,14 @@ The best part? The aim is to reuse ZERO vanilla content, and any reused content 
 Thus, this mod is grounded in semi-realistic chemistry and physics. <br>
 <br>
 
+## Notes
+</div>
+Project: Overthrow is heavily in progress, so some things may be redone/overridden. <br>
+Due to this, I recommend restarting the campaign every tenth of an update, when the middle number changes.
+<br>
+
+<div align = center>
+
 ## Overview
 </div>
 - Currently only 40 pieces of unique content. <br>
