@@ -1,0 +1,7 @@
+planet: therma
+sector: 7
+captureWave: 500
+difficulty: 1
+research: therma
+alwaysUnlocked: true
+outline: false

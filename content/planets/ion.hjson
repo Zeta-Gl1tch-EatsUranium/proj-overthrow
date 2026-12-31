@@ -107,6 +107,8 @@ bloom: false
 visible: true
 iconColor: 5c6f68
 // Gamering
+launchMusic: nebulav2
+
 alwaysUnlocked: true
 accessible: true
 sectorSize: 2
@@ -114,7 +116,7 @@ startSector: 11
 clearSectorOnLose: true
 allowLaunchSchematics: true
 allowLaunchToNumbered: true
-allowLaunchLoadout: true
+allowLaunchLoadout: false
 allowSectorInvasion: false
 allowWaves: true
 defaultCore: korracore-origin

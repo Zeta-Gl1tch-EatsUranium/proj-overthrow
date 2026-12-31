@@ -1,7 +1,7 @@
 type: cellLiquid
 gas: false
 heatCapacity: 0.5
-flammability: 0.35
+flammability: 0
 explosiveness: 0
 viscosity: 0.75
 temperature: 0.6

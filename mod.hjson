@@ -48,11 +48,6 @@ version: "Alpha 0.0.1"
 minGameVersion: 160
 hidden: false
 contentOrder: [
-  // Planets
-pyla
-ion
-  treafa
-therma
   // Items
 iron
 gold
@@ -61,11 +56,18 @@ liquidzelyne
 pressure
 mineralwater
   // Blocks
-    // Cores & Storage
+    // Cores, Core Units, & Storage
       // Korra
 korracore-origin
 korracore-matrix
 korracore-nexus
+korracoreunit-echo
+      // Sartrov
+      // Overgrowth
+      // Tyra
+    // Logic
+messageterminal
+      // Korra
       // Sartrov
       // Overgrowth
       // Tyra
@@ -131,12 +133,6 @@ rotor
       // Overgrowth
       // Tyra
   // Units
-    // Core
-      // Korra
-korracoreunit-echo
-      // Sartrov
-      // Overgrowth
-      // Tyra
     // Offensive
       // Korra
       // Sartrov
@@ -193,6 +189,11 @@ potrainstorm-wind
 potsnow
 potsnowstorm
 duststorm
+  // Planets
+pyla
+ion
+  treafa
+therma
   // Sectors
 01-basin
 ]

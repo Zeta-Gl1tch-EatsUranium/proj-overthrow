@@ -1,0 +1,67 @@
+type: 
+flying: 
+hovering: 
+hoverable: 
+canDrown: 
+outlines: false
+health: 
+armor: 
+hitSize: 
+speed: 
+rotateSpeed: 
+isEnemy: true
+controller: AI
+weapons: [
+  {
+  }
+]
+faceTarget: true
+range: 
+research: {
+  planet: ion
+  parent: korracore-origin
+}
+alwaysUnlocked: true
+shownPlanets: [
+  ion
+]
+// Special - Boat
+// Special - Mech
+mechLegColor: 
+mechFrontSway: 0
+mechSideSway: 0
+mechStride: 0
+// Special - Spider
+legMoveSpace: 
+legCount: 
+legLength: 
+legSpeed: 
+legForwardScl: 
+// Special - Flying
+lowAltitude: true
+engineOffset: 0
+engines: [
+    {
+
+    }
+]
+// Haha I killed the hover cuz I don't care for them enough
+// Special - Centipede
+drawBody: 
+drawCell: 
+segments: 
+segmentScl: 
+segmentPhase: 
+segmentMag: 
+groundLayer:  
+// Special - Core & Builder [must be paired with others]
+itemCapacity: 
+mineFloor: true
+mineWalls: true
+mineSpeed: 6.5
+mineTier: 1
+mineRange: 80
+rotateToBuilding: 
+buildSpeed: 1
+buildBeamOffset: 5
+targetable: false

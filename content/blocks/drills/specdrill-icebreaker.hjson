@@ -13,11 +13,11 @@ research: {
     planet: ion
     parent: drill-rotary
     objectives: [
-    {
-        type: onSector
-        preset: planetaryTerminal
-    }
-  ]
+      {
+        type: sectorComplete
+        preset: sectorlock
+      }
+    ]
 }
 researchCost: [
     iron/150

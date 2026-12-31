@@ -1,6 +1,6 @@
 planet: ion
 sector: 11
-captureWave: 0
+captureWave: 1
 difficulty: 1
 research: ion
 alwaysUnlocked: true

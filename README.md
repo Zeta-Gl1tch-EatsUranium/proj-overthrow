@@ -65,7 +65,7 @@ Music solely made by Zeta-Gl1tch- <br>
 Making a mod for someone like me would not be possible without peak people helping and playtesting! <br>
 So, thank you to all of these people: <br>
 Sh1penfire for helping with their IMMENSE KNOWLEDGE OF MODDING. <br>
-ProtoN for helping with a few lines of code lol. <br>
+ProtoN for helping with some coding errors. <br>
 Noobtech Corporation and Andrei for playtesting. <br>
 <br>
 
@@ -76,4 +76,4 @@ Noobtech Corporation and Andrei for playtesting. <br>
 And obviously, there was some inspiration: <br>
 Aquarion inspired the core drone sprites. <br>
 Asthosus for all the code I borrowed (even including this README!), but fortunately its only the basics while I was still learning. <br>
-Meld because I'm addicted to it and breaking HJSON like I intend to do wouldn't be possible without Sh1penfire! <br>
+Meld for not only borrowing code, but learning off its assets, with permission of course. <br>

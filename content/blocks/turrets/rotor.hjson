@@ -12,11 +12,11 @@ research: {
     planet: ion
     parent: korracore-origin
     objectives: [
-    {
-        type: onSector
-        preset: planetaryTerminal
-    }
-  ]
+      {
+        type: sectorComplete
+        preset: sectorlock
+      }
+    ]
 }
 researchCost: [
     iron/10

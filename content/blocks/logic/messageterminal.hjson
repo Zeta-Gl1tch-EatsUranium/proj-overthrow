@@ -1,0 +1,29 @@
+type: messageBlock
+size: 1
+squareSprite: false
+health: 120
+armor: 0
+category: logic
+requirements: [
+    iron/5
+    gold/10
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: korracore-origin
+    objectives: [
+        {
+            type: sectorComplete
+            preset: sectorlock
+        }
+    ]
+}
+researchCost: [
+    iron/100
+    gold/250
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]

@@ -13,7 +13,7 @@ research: {
     parent: korracore-origin
 }
 researchCostMultiplier: 0
-alwaysUnlocked: false
+alwaysUnlocked: true
 shownPlanets: [
     ion
     ]

@@ -15,11 +15,11 @@ research: {
     planet: ion
     parent: korracore-origin
     objectives: [
-    {
-        type: onSector
-        preset: planetaryTerminal
-    }
-  ]
+      {
+        type: sectorComplete
+        preset: sectorlock
+      }
+    ]
 }
 researchCost: [
     iron/2250
@@ -61,7 +61,7 @@ effect: {
   interp: pow2
   sizeInterp: pow2Out
 }
-healPercent: 0.05
+healPercent: 0.055
 drawer: {
   type: drawMulti
   drawers: [

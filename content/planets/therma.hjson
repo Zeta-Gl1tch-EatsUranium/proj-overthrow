@@ -105,5 +105,5 @@ allowLaunchToNumbered: false
 allowLaunchLoadout: false
 allowSectorInvasion: false
 allowWaves: true
-defaultCore: core-bastion
+defaultCore: korracore-origin
 prebuildBase: false

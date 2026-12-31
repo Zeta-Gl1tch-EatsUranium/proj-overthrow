@@ -2,7 +2,7 @@ type: liquid
 gas: false
 heatCapacity: 0.20
 flammability: 0
-explosiveness: 0.5
+explosiveness: 0
 viscosity: 0.5
 temperature: 0.5
 color: 218d92
