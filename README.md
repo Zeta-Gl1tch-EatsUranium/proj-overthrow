@@ -65,7 +65,7 @@ Music solely made by Zeta-Gl1tch- <br>
 Making a mod for someone like me would not be possible without peak people helping and playtesting! <br>
 So, thank you to all of these people: <br>
 Sh1penfire for helping with their IMMENSE KNOWLEDGE OF MODDING. <br>
-ProtoN for helping with a single line of code lol. <br>
+ProtoN for helping with a few lines of code lol. <br>
 Noobtech Corporation and Andrei for playtesting. <br>
 <br>
 
