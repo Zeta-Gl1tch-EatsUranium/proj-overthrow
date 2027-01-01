@@ -7,6 +7,7 @@ category: logic
 requirements: [
     iron/5
     gold/10
+    silicon/5
 ]
 buildTime: 30
 research: {
@@ -21,7 +22,8 @@ research: {
 }
 researchCost: [
     iron/100
-    gold/250
+    gold/200
+    silicon/50
 ]
 alwaysUnlocked: false
 shownPlanets: [

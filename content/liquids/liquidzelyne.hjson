@@ -14,6 +14,9 @@ shownPlanets: [
     ion
 ]
 // Special
+capPuddles: false
+moveThroughBlocks: true
+blockReactive: false
 spreadTarget: mineralwater
 spreadConversion: 1.25
 removeScaling: 0.25

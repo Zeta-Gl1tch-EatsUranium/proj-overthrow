@@ -1,0 +1,33 @@
+type: logicDisplay
+size: 2
+squareSprite: true
+health: 160
+armor: 0
+category: logic
+requirements: [
+    iron/20
+    gold/20
+    silicon/10
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: logicchip
+    objectives: [
+        {
+            type: sectorComplete
+            preset: sectorlock
+        }
+    ]
+}
+researchCost: [
+  iron/150
+  gold/100
+  silicon/75
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+displaySize: 52

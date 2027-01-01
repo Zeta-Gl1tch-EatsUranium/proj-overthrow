@@ -1,0 +1,33 @@
+type: memoryBlock
+size: 1
+squareSprite: false
+health: 120
+armor: 0
+category: logic
+requirements: [
+    iron/10
+    gold/20
+    silicon/15
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: logicchip
+    objectives: [
+        {
+            type: sectorComplete
+            preset: sectorlock
+        }
+    ]
+}
+researchCost: [
+    iron/100
+    gold/150
+    silicon/75
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+memoryCapacity: 64

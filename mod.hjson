@@ -3,7 +3,6 @@ displayName: "[[]#89939c]Project:[[]] [[]#c7a4f5]Overthrow[[]]"
 subtitle: "Nothing built lasts forever."
 author:
 '''
-
 CODERS & DESIGNERS:
 [[]#3eb489]Zeta-Gl1tch,[[]] [[]#b15f39]Sh1penfire.[[]]
   PLAYTESTERS:
@@ -13,36 +12,41 @@ CODERS & DESIGNERS:
 '''
 description:
 '''
-Nothing built lasts forever.
-But chaos and emptiness doesn't last forever either.
-    Restore peace to [[]#5c6f68]Ion.[[]]
-    Restore the [[]#886fd6]Apex Korra.[[]]
-        Fend off the [[]#eab678]Sartrov.[[]]
-        Fend off the [[]#5d69c4]Overgrowth.[[]]
-        Fend off the [[]#f15454]Tyra.[[]]
+Rebuild from the ashes of the [[]#886fd6]Apex Korra.[[]]
+The [[]#886fd6]Apex Korra[[]] were once a great race, providing stability to planets such as [[]#71897d]Ion,[[]] who would otherwise be fought over for their resource density.
 
-A simple mod that adds a new campaign by getting the most out of HJSON.
-We aim to have SOLELY unique content, and any overlaping names will have their own unique properties.
-The basic idea is that there are 4 teams, which each have their set of unique content, and you only play as ONE of them!
+But alas, peace doesn't last.
+But chaos and emptiness doesn't have to last either.
+Restore the race of the [[]#886fd6]Apex Korra.[[]] You are their descendants, after all.
+Restore peace to Ion.
 
-Inspired by:
-Aquarion
-  Asthosus
-    [[]#ea9ad6]Meld[[]]
+Though said simply, this task will not be easy.
+Two aggressive factions, along with an invasive species will fight you off.
+Despite these challenges, you must push forward.
 
-COMPLETED CONTENT:
-1 Campaign Sector, 0 Optional Sectors
-2 Items, 2 Fluids
-3 Korra Cores, 0 Sartrov Cores, 0 Overgrowth Cores, 0 Tyra Cores
-Level 1 Distribution, Level 1 Fluid Distribution, Level 1 Power Distribution
-1 Ground Drill, 1 Wall Drill, 1 Vent Drill
-0 Factories
-1 Power Producer
-0 Walls, 1 Repair Field
-1 Turret
-0 Units, 1 Core Unit
-3 Biomes, 2 Ores
-3 Research Logs
+FEND OFF THE [[]#eab678]SARTROV.[[]]
+FEND OFF [[]#eab678]THEIR[[]] [[]#5d69c4]OVERGROWTH.[[]]
+FEND OFF THE [[]#f15454]TYRA.[[]]
+RESTORE PEACE, ONCE AND FOR ALL.
+DO NOT LET [[]#886fd6]THEM[[]] DOWN.
+
+
+
+[[]#89939c]Project:[[]] [[]#c7a4f5]Overthrow[[]] is an HJSON mod at heart,
+but in soul, we aim to break it, similar to mods such as [[]#ea9ad6]Meld.[[]]
+And one last thing before the other credits and content; because of heavy development, I highly recommend restarting the campaign every time the middle number changes.
+
+Sprites were inspired by Aquarion.
+Mechanics were inspired by Asthosus and [[]#ea9ad6]Meld.[[]] Along with this, both of these mods helped me learn the code required for modding!
+
+Including enemy-only and sandbox-only pieces of content, [[]#89939c]Project:[[]] [[]#c7a4f5]Overthrow[[]] has:
+2 items.
+3 fluids.
+28 total interactable blocks.
+1 unit.
+3 biomes made up of 3 distinct environmental block sets and 2 ore sets.
+1 playable sector.
+3 research logs.
 '''
 version: "Alpha 0.0.1"
 minGameVersion: 160
@@ -66,6 +70,10 @@ korracoreunit-echo
       // Overgrowth
       // Tyra
     // Logic
+logicchip
+memorychip
+trigger
+projector
 messageterminal
       // Korra
       // Sartrov

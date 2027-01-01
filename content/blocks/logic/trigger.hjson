@@ -1,0 +1,31 @@
+type: switchBlock
+size: 1
+squareSprite: true
+health: 160
+armor: 0
+category: logic
+requirements: [
+    iron/10
+    gold/5
+    silicon/5
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: logicchip
+    objectives: [
+        {
+            type: sectorComplete
+            preset: sectorlock
+        }
+    ]
+}
+researchCost: [
+  iron/100
+  gold/50
+  silicon/50
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]

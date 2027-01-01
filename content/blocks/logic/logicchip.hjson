@@ -1,0 +1,34 @@
+type: logicBlock
+size: 1
+squareSprite: false
+health: 120
+armor: 0
+category: logic
+requirements: [
+    iron/15
+    gold/30
+    silicon/20
+]
+buildTime: 30
+research: {
+    planet: ion
+    parent: logicchip
+    objectives: [
+        {
+            type: sectorComplete
+            preset: sectorlock
+        }
+    ]
+}
+researchCost: [
+    iron/150
+    gold/200
+    silicon/100
+]
+alwaysUnlocked: false
+shownPlanets: [
+    ion
+    ]
+// Special
+instructionsPerTick: 3
+range: 80
